@@ -1,5 +1,8 @@
 # fixdecoder_zig
 
+[![Platform: macOS · ARM64 and Intel](https://img.shields.io/badge/apple-macOS%20%C2%B7%20ARM64%20and%20Intel-lightgrey?logo=apple&logoColor=white)](#build)
+[![Platform: Linux x86-64 · ARM64](https://img.shields.io/badge/linux-x86--64%20%C2%B7%20ARM64-lightgrey?logo=linux)](#build)
+
 Zig rewrite of the Rust `fixdecoder` app from
 [`~/github/fixdecoder_rs`](/Users/sclarke/github/fixdecoder_rs).
 
